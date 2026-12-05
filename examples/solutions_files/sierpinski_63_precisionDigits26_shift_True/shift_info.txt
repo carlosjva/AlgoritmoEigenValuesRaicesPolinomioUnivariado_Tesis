@@ -1,0 +1,2 @@
+Time taken for the shift: 0.45900440216064453 seconds
+The shift is c = -1/63
